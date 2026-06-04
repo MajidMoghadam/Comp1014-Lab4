@@ -1,0 +1,5 @@
+John Smith 1001 74.6
+Jane Doe 1002 83
+Ali Khan 1003 83
+Sara Lee 1004 81.4
+Mike Brown 1005 70.2

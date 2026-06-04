@@ -1,0 +1,15 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="FullCardGame-DEMO/FullCardGame-DEMO.vcxproj" Id="b2ea7344-8cb3-403f-81af-48a86604b532" />
+  <Project Path="FullCardGame/FullCardGame.vcxproj" Id="8e865351-4968-4fcf-b9f5-4a4b630d4227" />
+  <Project Path="Lab04-ScreenShots/Lab04-ScreenShots.vcxproj" Id="8fe1a4ad-3859-456f-a812-e6627ad4c98f" />
+  <Project Path="Leaderboard-System/Leaderboard-System.vcxproj" Id="485ce417-6349-4551-9c3f-b161d6206966" />
+  <Project Path="Lesson10-CodeAlong3/Lesson10-CodeAlong3.vcxproj" Id="433ad093-d0cd-4acc-b7fc-566c9bd79e58" />
+  <Project Path="Quiz3-Solution/Quiz3-Solution.vcxproj" Id="13afa86d-89f2-4064-b3ab-a1ff905c1201" />
+  <Project Path="Quiz3/Quiz3.vcxproj" Id="0192ada8-130e-469f-9fce-21442af725c2" />
+  <Project Path="Test1b-Solution/Test1b-Solution.vcxproj" Id="11632a8c-78a1-4a7c-b830-a4580102d01a" />
+  <Project Path="Test1b-StarterCode/Test1b-StarterCode.vcxproj" Id="a0318d5b-0673-4cd8-95c5-440cfac82320" />
+</Solution>
