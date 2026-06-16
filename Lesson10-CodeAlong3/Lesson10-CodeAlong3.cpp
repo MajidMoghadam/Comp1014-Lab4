@@ -98,6 +98,7 @@ int main()
 } //end of main
 
 // ==== BUILD DECK FUNCTION ====
+///===========================================
 void buildDeck(Card deck[])
 {
     string ranks[] =
