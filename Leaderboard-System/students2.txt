@@ -4,3 +4,4 @@ Ali Khan 1003 82
 Sara Lee 1004 80.4 
 Mike Brown 1005 69.2 
 Rahul Singh 1006 80 
+Majid Ali 1007 78.5
