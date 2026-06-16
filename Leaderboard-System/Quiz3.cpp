@@ -152,6 +152,7 @@ void dealHand(Card deck[], Card hand[])
 }
 
 // ================= SORT HAND =================
+//=================================================
 void sortHand(Card hand[])
 {
     for (int i = 0; i < HAND_SIZE - 1; i++)
