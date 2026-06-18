@@ -6,7 +6,7 @@ struct Item {
     string name;
     int stock;
 };
-
+//-----------------------------
 void updateInventory(Item* ptr) {
     if (ptr->stock <= 10) {
         ptr->stock += 15;
