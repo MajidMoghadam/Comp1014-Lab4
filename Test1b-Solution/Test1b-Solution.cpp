@@ -20,7 +20,7 @@ int countSeventyFives(int arr[], int size)
 
     return count;
 }
-
+//--------------------------------------------------
 //--------------------------------------
 // Function 2: Sort array (ascending)
 //--------------------------------------
