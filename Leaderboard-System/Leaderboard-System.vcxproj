@@ -21,9 +21,6 @@
   <ItemGroup>
     <ClCompile Include="Quiz3.cpp" />
   </ItemGroup>
-  <ItemGroup>
-    <Text Include="students.txt" />
-  </ItemGroup>
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
